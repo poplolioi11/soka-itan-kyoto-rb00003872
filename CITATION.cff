@@ -1,0 +1,46 @@
+{
+  "cff-version": "1.2.0",
+  "message": "Cite the archived release and identify the source canvas and column.",
+  "type": "dataset",
+  "title": "瘡科醫譚（京都大學藏本）轉錄 / Sōka itan (Discourses on Sores): Transcription",
+  "authors": [
+    {
+      "family-names": "Chu",
+      "given-names": "Chen-Yu",
+      "orcid": "https://orcid.org/0009-0003-9738-6914"
+    }
+  ],
+  "version": "0.1.0",
+  "date-released": "2026-12-02",
+  "repository-code": "https://github.com/poplolioi11/soka-itan-kyoto-rb00003872",
+  "url": "https://github.com/poplolioi11/soka-itan-kyoto-rb00003872",
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "History of Medicine",
+    "醫學史",
+    "History of Japanese Medicine",
+    "日本醫學史",
+    "History of Surgery",
+    "外科史",
+    "Dermatology",
+    "皮膚病學",
+    "Medical Manuscripts",
+    "醫學手稿",
+    "Medical Terminology",
+    "醫學術語",
+    "Edo Period",
+    "江戶時代",
+    "Katakana",
+    "片假名",
+    "Sōka itan",
+    "瘡科醫譚",
+    "Kobayashi Osamu",
+    "小林脩",
+    "皮膚科史",
+    "History of Dermatology",
+    "醫案",
+    "Medical Case Histories",
+    "瘡科醫談"
+  ],
+  "doi": "10.5281/zenodo.24733299"
+}
